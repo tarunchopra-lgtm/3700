@@ -3,4 +3,4 @@
 # Repeating a ticker creates independent trackers: SPY_1.json, SPY_2.json, etc.
 # Active trade configuration (first non-comment line will be used):
 # supply and demand
-SPY261204C00738000 2 2 1.8 2.2 3
+#SPY261204C00738000 2 2 1.8 2.2 3

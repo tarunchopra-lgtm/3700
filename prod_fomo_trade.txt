@@ -17,4 +17,5 @@ nbis 50 85 80 90 100
 # testing prod update via git
 bac 100 46.5 46 48 51
 #nflx 50 50 47 53 70
+amat 20 315 303 325 340
 

@@ -16,7 +16,7 @@ nbis 50 85 80 90 100
 #wday 20 171 168 174 190
 #msft 30 466 460 471 500
 # testing prod update via git
-bac 100 45 44 48 51
+#bac 100 45 44 48 51
 #nflx 50 50 47 53 70
 amat 20 315 303 325 340
 tsla 10 355 343 366 400
